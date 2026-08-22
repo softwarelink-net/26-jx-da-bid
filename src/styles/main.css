@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --banner-h: 40px;
+  --archive-navy: #1e3a8a;
+  --archive-teal: #0d9488;
+  --archive-cyan: #0369a1;
+  --archive-deep: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  padding-top: 40px;
+  font-family: 'Noto Sans SC', 'PingFang SC', system-ui, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .panel {
+    @apply bg-white rounded-xl shadow-panel border border-slate-100;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-archive-navy px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-900 disabled:opacity-50;
+  }
+
+  .btn-teal {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-archive-teal px-4 py-2 text-sm font-medium text-white transition hover:bg-teal-700 disabled:opacity-50;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded px-2 py-0.5 text-xs font-semibold;
+  }
+}

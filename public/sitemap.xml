@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+    http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+    http://www.google.com/schemas/sitemap-image/1.1
+    http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
+  <!-- 首页：嘉兴档案长久保存态势大屏（唯一含 image:image） -->
+  <url>
+    <loc>https://26-jx-da-bid.softwarelink.net/</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://26-jx-da-bid.softwarelink.net/dashboard-preview.png</image:loc>
+      <image:title>2026嘉兴市档案馆电子档案系统XC改造招标公告控制台预览</image:title>
+      <image:caption>嘉兴市电子档案长久保存业务管理系统XC改造项目（330400260240010000014-建新-JXSJ-2026-97）全馆四性检测合格率 · 信创达标率 · 数据迁移进度态势大屏演示截图</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 公开招标公告（免密公示，SEO 核心落地页） -->
+  <url>
+    <loc>https://26-jx-da-bid.softwarelink.net/tender</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 身份认证 / 登录入口 -->
+  <url>
+    <loc>https://26-jx-da-bid.softwarelink.net/login</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 电子档案全息台账与 AIP 固化封装中枢 -->
+  <url>
+    <loc>https://26-jx-da-bid.softwarelink.net/archives</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 电子档案四性检测与格式长久转换工作台 -->
+  <url>
+    <loc>https://26-jx-da-bid.softwarelink.net/four-nature</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 历史数据精准迁移与等保测评中心 -->
+  <url>
+    <loc>https://26-jx-da-bid.softwarelink.net/migration</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- 系统总控与底层操作安全审计 -->
+  <url>
+    <loc>https://26-jx-da-bid.softwarelink.net/system</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>
