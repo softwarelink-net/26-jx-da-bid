@@ -3,7 +3,7 @@
 > 部署域名 (Host): [https://26-jx-da-bid.softwarelink.net/](https://26-jx-da-bid.softwarelink.net/)  
 > 项目仓库 (Repo): [https://github.com/softwarelink-net/26-jx-da-bid](https://github.com/softwarelink-net/26-jx-da-bid)
 
-![控制台预览](docs/assets/dashboard-preview.png)
+![控制台预览](https://26-jx-da-bid.softwarelink.net/dashboard-preview.png)
 
 ---
 
